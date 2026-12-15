@@ -73,7 +73,7 @@ const galleryItems = images
   .map(
     ({ preview, original, description }) =>
       `<li class="gallery-item">
-        <a class="gallery-link" href="${original}" data-glightbox="description: ${description}">
+        <a class="gallery-link" href="${original}" data-description="description: ${description}">
           <img
             class="gallery-image"
             src="${preview}"
